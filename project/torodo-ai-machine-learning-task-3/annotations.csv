@@ -1,0 +1,1051 @@
+image_id,batch,inspector,label,labelled_on,entry_method
+patch_0001,1,A,broken_end,2026-10-05,tablet
+patch_0002,1,A,ok,2026-10-05,tablet
+patch_0003,1,A,stain,2026-10-05,tablet
+patch_0004,1,A,ok,2026-10-05,tablet
+patch_0005,1,A,stain,2026-10-05,tablet
+patch_0006,1,A,broken_end,2026-10-05,tablet
+patch_0007,1,A,stain,2026-10-05,tablet
+patch_0008,1,A,slub,2026-10-05,tablet
+patch_0009,1,A,ok,2026-10-05,tablet
+patch_0010,1,A,slub,2026-10-05,tablet
+patch_0011,1,A,hole,2026-10-05,tablet
+patch_0012,1,A,stain,2026-10-05,tablet
+patch_0013,1,A,slub,2026-10-05,tablet
+patch_0014,1,A,ok,2026-10-05,tablet
+patch_0015,1,A,ok,2026-10-05,tablet
+patch_0016,1,A,ok,2026-10-05,tablet
+patch_0017,1,A,ok,2026-10-05,tablet
+patch_0018,1,A,hole,2026-10-05,tablet
+patch_0019,1,A,ok,2026-10-05,tablet
+patch_0020,1,A,ok,2026-10-05,tablet
+patch_0021,1,A,stain,2026-10-05,tablet
+patch_0022,1,A,slub,2026-10-05,tablet
+patch_0023,1,A,broken_end,2026-10-05,tablet
+patch_0024,1,A,hole,2026-10-05,tablet
+patch_0025,1,A,stain,2026-10-05,tablet
+patch_0026,1,A,ok,2026-10-05,tablet
+patch_0027,1,A,stain,2026-10-05,tablet
+patch_0028,1,A,stain,2026-10-05,tablet
+patch_0029,1,A,ok,2026-10-05,tablet
+patch_0030,1,A,slub,2026-10-05,tablet
+patch_0031,1,A,ok,2026-10-05,tablet
+patch_0032,1,A,hole,2026-10-05,tablet
+patch_0033,1,A,hole,2026-10-05,tablet
+patch_0034,1,A,broken_end,2026-10-05,tablet
+patch_0035,1,A,ok,2026-10-05,tablet
+patch_0036,1,A,stain,2026-10-05,tablet
+patch_0037,1,A,hole,2026-10-05,tablet
+patch_0038,1,A,ok,2026-10-05,tablet
+patch_0039,1,A,hole,2026-10-05,tablet
+patch_0040,1,A,ok,2026-10-05,tablet
+patch_0041,1,A,broken_end,2026-10-05,tablet
+patch_0042,1,A,hole,2026-10-05,tablet
+patch_0043,1,A,ok,2026-10-05,tablet
+patch_0044,1,A,ok,2026-10-05,tablet
+patch_0045,1,A,broken_end,2026-10-05,tablet
+patch_0046,1,A,stain,2026-10-05,tablet
+patch_0047,1,A,stain,2026-10-05,tablet
+patch_0048,1,A,ok,2026-10-05,tablet
+patch_0049,1,A,ok,2026-10-05,tablet
+patch_0050,1,A,ok,2026-10-05,tablet
+patch_0001,1,B,broken_end,2026-10-05,tablet
+patch_0002,1,B,ok,2026-10-05,tablet
+patch_0003,1,B,stain,2026-10-05,tablet
+patch_0004,1,B,broken_end,2026-10-05,tablet
+patch_0005,1,B,ok,2026-10-05,tablet
+patch_0006,1,B,slub,2026-10-05,tablet
+patch_0007,1,B,stain,2026-10-05,tablet
+patch_0008,1,B,broken_end,2026-10-05,tablet
+patch_0009,1,B,ok,2026-10-05,tablet
+patch_0010,1,B,slub,2026-10-05,tablet
+patch_0011,1,B,hole,2026-10-05,tablet
+patch_0012,1,B,stain,2026-10-05,tablet
+patch_0013,1,B,slub,2026-10-05,tablet
+patch_0014,1,B,ok,2026-10-05,tablet
+patch_0015,1,B,ok,2026-10-05,tablet
+patch_0016,1,B,ok,2026-10-05,tablet
+patch_0017,1,B,ok,2026-10-05,tablet
+patch_0018,1,B,hole,2026-10-05,tablet
+patch_0019,1,B,ok,2026-10-05,tablet
+patch_0020,1,B,ok,2026-10-05,tablet
+patch_0021,1,B,stain,2026-10-05,tablet
+patch_0022,1,B,slub,2026-10-05,tablet
+patch_0023,1,B,broken_end,2026-10-05,tablet
+patch_0024,1,B,hole,2026-10-05,tablet
+patch_0025,1,B,stain,2026-10-05,tablet
+patch_0026,1,B,ok,2026-10-05,tablet
+patch_0027,1,B,ok,2026-10-05,tablet
+patch_0028,1,B,stain,2026-10-05,tablet
+patch_0029,1,B,ok,2026-10-05,tablet
+patch_0030,1,B,slub,2026-10-05,tablet
+patch_0031,1,B,ok,2026-10-05,tablet
+patch_0032,1,B,hole,2026-10-05,tablet
+patch_0033,1,B,hole,2026-10-05,tablet
+patch_0034,1,B,broken_end,2026-10-05,tablet
+patch_0035,1,B,ok,2026-10-05,tablet
+patch_0036,1,B,stain,2026-10-05,tablet
+patch_0037,1,B,ok,2026-10-05,tablet
+patch_0038,1,B,ok,2026-10-05,tablet
+patch_0039,1,B,hole,2026-10-05,tablet
+patch_0040,1,B,stain,2026-10-05,tablet
+patch_0041,1,B,broken_end,2026-10-05,tablet
+patch_0042,1,B,ok,2026-10-05,tablet
+patch_0043,1,B,slub,2026-10-05,tablet
+patch_0044,1,B,ok,2026-10-05,tablet
+patch_0045,1,B,broken_end,2026-10-05,tablet
+patch_0046,1,B,stain,2026-10-05,tablet
+patch_0047,1,B,ok,2026-10-05,tablet
+patch_0048,1,B,ok,2026-10-05,tablet
+patch_0049,1,B,ok,2026-10-05,tablet
+patch_0050,1,B,ok,2026-10-05,tablet
+patch_0051,2,A,hole,2026-10-06,tablet
+patch_0052,2,A,ok,2026-10-06,tablet
+patch_0053,2,A,stain,2026-10-06,tablet
+patch_0054,2,A,broken_end,2026-10-06,tablet
+patch_0055,2,A,ok,2026-10-06,tablet
+patch_0056,2,A,ok,2026-10-06,tablet
+patch_0057,2,A,hole,2026-10-06,tablet
+patch_0058,2,A,ok,2026-10-06,tablet
+patch_0059,2,A,slub,2026-10-06,tablet
+patch_0060,2,A,hole,2026-10-06,tablet
+patch_0061,2,A,stain,2026-10-06,tablet
+patch_0062,2,A,ok,2026-10-06,tablet
+patch_0063,2,A,ok,2026-10-06,tablet
+patch_0064,2,A,ok,2026-10-06,tablet
+patch_0065,2,A,stain,2026-10-06,tablet
+patch_0066,2,A,slub,2026-10-06,tablet
+patch_0067,2,A,ok,2026-10-06,tablet
+patch_0068,2,A,broken_end,2026-10-06,tablet
+patch_0069,2,A,ok,2026-10-06,tablet
+patch_0070,2,A,ok,2026-10-06,tablet
+patch_0071,2,A,stain,2026-10-06,tablet
+patch_0072,2,A,slub,2026-10-06,tablet
+patch_0073,2,A,hole,2026-10-06,tablet
+patch_0074,2,A,ok,2026-10-06,tablet
+patch_0075,2,A,broken_end,2026-10-06,tablet
+patch_0076,2,A,slub,2026-10-06,tablet
+patch_0077,2,A,ok,2026-10-06,tablet
+patch_0078,2,A,hole,2026-10-06,tablet
+patch_0079,2,A,ok,2026-10-06,tablet
+patch_0080,2,A,hole,2026-10-06,tablet
+patch_0081,2,A,ok,2026-10-06,tablet
+patch_0082,2,A,slub,2026-10-06,tablet
+patch_0083,2,A,stain,2026-10-06,tablet
+patch_0084,2,A,ok,2026-10-06,tablet
+patch_0085,2,A,ok,2026-10-06,tablet
+patch_0086,2,A,stain,2026-10-06,tablet
+patch_0087,2,A,stain,2026-10-06,tablet
+patch_0088,2,A,ok,2026-10-06,tablet
+patch_0089,2,A,ok,2026-10-06,tablet
+patch_0090,2,A,ok,2026-10-06,tablet
+patch_0091,2,A,stain,2026-10-06,tablet
+patch_0092,2,A,ok,2026-10-06,tablet
+patch_0093,2,A,stain,2026-10-06,tablet
+patch_0094,2,A,stain,2026-10-06,tablet
+patch_0095,2,A,ok,2026-10-06,tablet
+patch_0096,2,A,ok,2026-10-06,tablet
+patch_0097,2,A,hole,2026-10-06,tablet
+patch_0098,2,A,stain,2026-10-06,tablet
+patch_0099,2,A,stain,2026-10-06,tablet
+patch_0100,2,A,slub,2026-10-06,tablet
+patch_0051,2,B,hole,2026-10-06,tablet
+patch_0052,2,B,ok,2026-10-06,tablet
+patch_0053,2,B,stain,2026-10-06,tablet
+patch_0054,2,B,broken_end,2026-10-06,tablet
+patch_0055,2,B,hole,2026-10-06,tablet
+patch_0056,2,B,stain,2026-10-06,tablet
+patch_0057,2,B,stain,2026-10-06,tablet
+patch_0058,2,B,ok,2026-10-06,tablet
+patch_0059,2,B,slub,2026-10-06,tablet
+patch_0060,2,B,hole,2026-10-06,tablet
+patch_0061,2,B,stain,2026-10-06,tablet
+patch_0062,2,B,ok,2026-10-06,tablet
+patch_0063,2,B,ok,2026-10-06,tablet
+patch_0064,2,B,ok,2026-10-06,tablet
+patch_0065,2,B,stain,2026-10-06,tablet
+patch_0066,2,B,ok,2026-10-06,tablet
+patch_0067,2,B,ok,2026-10-06,tablet
+patch_0068,2,B,broken_end,2026-10-06,tablet
+patch_0069,2,B,ok,2026-10-06,tablet
+patch_0070,2,B,ok,2026-10-06,tablet
+patch_0071,2,B,stain,2026-10-06,tablet
+patch_0072,2,B,slub,2026-10-06,tablet
+patch_0073,2,B,hole,2026-10-06,tablet
+patch_0074,2,B,ok,2026-10-06,tablet
+patch_0075,2,B,broken_end,2026-10-06,tablet
+patch_0076,2,B,slub,2026-10-06,tablet
+patch_0077,2,B,ok,2026-10-06,tablet
+patch_0078,2,B,hole,2026-10-06,tablet
+patch_0079,2,B,ok,2026-10-06,tablet
+patch_0080,2,B,hole,2026-10-06,tablet
+patch_0081,2,B,ok,2026-10-06,tablet
+patch_0082,2,B,slub,2026-10-06,tablet
+patch_0083,2,B,stain,2026-10-06,tablet
+patch_0084,2,B,ok,2026-10-06,tablet
+patch_0085,2,B,ok,2026-10-06,tablet
+patch_0086,2,B,stain,2026-10-06,tablet
+patch_0087,2,B,stain,2026-10-06,tablet
+patch_0088,2,B,ok,2026-10-06,tablet
+patch_0089,2,B,ok,2026-10-06,tablet
+patch_0090,2,B,ok,2026-10-06,tablet
+patch_0091,2,B,stain,2026-10-06,tablet
+patch_0092,2,B,ok,2026-10-06,tablet
+patch_0093,2,B,stain,2026-10-06,tablet
+patch_0094,2,B,stain,2026-10-06,tablet
+patch_0095,2,B,ok,2026-10-06,tablet
+patch_0096,2,B,ok,2026-10-06,tablet
+patch_0097,2,B,hole,2026-10-06,tablet
+patch_0098,2,B,stain,2026-10-06,tablet
+patch_0099,2,B,stain,2026-10-06,tablet
+patch_0100,2,B,slub,2026-10-06,tablet
+patch_0101,3,A,ok,2026-10-07,tablet
+patch_0102,3,A,ok,2026-10-07,tablet
+patch_0103,3,A,stain,2026-10-07,tablet
+patch_0104,3,A,hole,2026-10-07,tablet
+patch_0105,3,A,ok,2026-10-07,tablet
+patch_0106,3,A,ok,2026-10-07,tablet
+patch_0107,3,A,stain,2026-10-07,tablet
+patch_0108,3,A,stain,2026-10-07,tablet
+patch_0109,3,A,ok,2026-10-07,tablet
+patch_0110,3,A,ok,2026-10-07,tablet
+patch_0111,3,A,broken_end,2026-10-07,tablet
+patch_0112,3,A,ok,2026-10-07,tablet
+patch_0113,3,A,stain,2026-10-07,tablet
+patch_0114,3,A,ok,2026-10-07,tablet
+patch_0115,3,A,slub,2026-10-07,tablet
+patch_0116,3,A,ok,2026-10-07,tablet
+patch_0117,3,A,ok,2026-10-07,tablet
+patch_0118,3,A,ok,2026-10-07,tablet
+patch_0119,3,A,stain,2026-10-07,tablet
+patch_0120,3,A,ok,2026-10-07,tablet
+patch_0121,3,A,hole,2026-10-07,tablet
+patch_0122,3,A,hole,2026-10-07,tablet
+patch_0123,3,A,ok,2026-10-07,tablet
+patch_0124,3,A,ok,2026-10-07,tablet
+patch_0125,3,A,ok,2026-10-07,tablet
+patch_0126,3,A,ok,2026-10-07,tablet
+patch_0127,3,A,stain,2026-10-07,tablet
+patch_0128,3,A,slub,2026-10-07,tablet
+patch_0129,3,A,ok,2026-10-07,tablet
+patch_0130,3,A,stain,2026-10-07,tablet
+patch_0131,3,A,ok,2026-10-07,tablet
+patch_0132,3,A,ok,2026-10-07,tablet
+patch_0133,3,A,hole,2026-10-07,tablet
+patch_0134,3,A,stain,2026-10-07,tablet
+patch_0135,3,A,ok,2026-10-07,tablet
+patch_0136,3,A,hole,2026-10-07,tablet
+patch_0137,3,A,ok,2026-10-07,tablet
+patch_0138,3,A,ok,2026-10-07,tablet
+patch_0139,3,A,slub,2026-10-07,tablet
+patch_0140,3,A,ok,2026-10-07,tablet
+patch_0141,3,A,broken_end,2026-10-07,tablet
+patch_0142,3,A,broken_end,2026-10-07,tablet
+patch_0143,3,A,stain,2026-10-07,tablet
+patch_0144,3,A,stain,2026-10-07,tablet
+patch_0145,3,A,ok,2026-10-07,tablet
+patch_0146,3,A,ok,2026-10-07,tablet
+patch_0147,3,A,ok,2026-10-07,tablet
+patch_0148,3,A,slub,2026-10-07,tablet
+patch_0149,3,A,stain,2026-10-07,tablet
+patch_0150,3,A,stain,2026-10-07,tablet
+patch_0101,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0102,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0103,3,B,stain,2026-10-07,"paper sheet, typed later"
+patch_0104,3,B,hole,2026-10-07,"paper sheet, typed later"
+patch_0105,3,B,stain,2026-10-07,"paper sheet, typed later"
+patch_0106,3,B,stain,2026-10-07,"paper sheet, typed later"
+patch_0107,3,B,stain,2026-10-07,"paper sheet, typed later"
+patch_0108,3,B,stain,2026-10-07,"paper sheet, typed later"
+patch_0109,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0110,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0111,3,B,broken_end,2026-10-07,"paper sheet, typed later"
+patch_0112,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0113,3,B,stain,2026-10-07,"paper sheet, typed later"
+patch_0114,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0115,3,B,slub,2026-10-07,"paper sheet, typed later"
+patch_0116,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0117,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0118,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0119,3,B,stain,2026-10-07,"paper sheet, typed later"
+patch_0120,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0121,3,B,hole,2026-10-07,"paper sheet, typed later"
+patch_0122,3,B,hole,2026-10-07,"paper sheet, typed later"
+patch_0123,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0124,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0125,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0126,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0127,3,B,stain,2026-10-07,"paper sheet, typed later"
+patch_0128,3,B,broken_end,2026-10-07,"paper sheet, typed later"
+patch_0129,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0130,3,B,stain,2026-10-07,"paper sheet, typed later"
+patch_0131,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0132,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0133,3,B,hole,2026-10-07,"paper sheet, typed later"
+patch_0134,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0135,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0136,3,B,hole,2026-10-07,"paper sheet, typed later"
+patch_0137,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0138,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0139,3,B,slub,2026-10-07,"paper sheet, typed later"
+patch_0140,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0141,3,B,broken_end,2026-10-07,"paper sheet, typed later"
+patch_0142,3,B,broken_end,2026-10-07,"paper sheet, typed later"
+patch_0143,3,B,stain,2026-10-07,"paper sheet, typed later"
+patch_0144,3,B,stain,2026-10-07,"paper sheet, typed later"
+patch_0145,3,B,hole,2026-10-07,"paper sheet, typed later"
+patch_0146,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0147,3,B,ok,2026-10-07,"paper sheet, typed later"
+patch_0148,3,B,slub,2026-10-07,"paper sheet, typed later"
+patch_0149,3,B,stain,2026-10-07,"paper sheet, typed later"
+patch_0150,3,B,stain,2026-10-07,"paper sheet, typed later"
+patch_0151,4,A,broken_end,2026-10-08,tablet
+patch_0152,4,A,stain,2026-10-08,tablet
+patch_0153,4,A,ok,2026-10-08,tablet
+patch_0154,4,A,hole,2026-10-08,tablet
+patch_0155,4,A,broken_end,2026-10-08,tablet
+patch_0156,4,A,ok,2026-10-08,tablet
+patch_0157,4,A,stain,2026-10-08,tablet
+patch_0158,4,A,ok,2026-10-08,tablet
+patch_0159,4,A,slub,2026-10-08,tablet
+patch_0160,4,A,ok,2026-10-08,tablet
+patch_0161,4,A,ok,2026-10-08,tablet
+patch_0162,4,A,stain,2026-10-08,tablet
+patch_0163,4,A,ok,2026-10-08,tablet
+patch_0164,4,A,slub,2026-10-08,tablet
+patch_0165,4,A,ok,2026-10-08,tablet
+patch_0166,4,A,ok,2026-10-08,tablet
+patch_0167,4,A,stain,2026-10-08,tablet
+patch_0168,4,A,ok,2026-10-08,tablet
+patch_0169,4,A,slub,2026-10-08,tablet
+patch_0170,4,A,hole,2026-10-08,tablet
+patch_0171,4,A,slub,2026-10-08,tablet
+patch_0172,4,A,ok,2026-10-08,tablet
+patch_0173,4,A,hole,2026-10-08,tablet
+patch_0174,4,A,hole,2026-10-08,tablet
+patch_0175,4,A,slub,2026-10-08,tablet
+patch_0176,4,A,stain,2026-10-08,tablet
+patch_0177,4,A,slub,2026-10-08,tablet
+patch_0178,4,A,hole,2026-10-08,tablet
+patch_0179,4,A,hole,2026-10-08,tablet
+patch_0180,4,A,ok,2026-10-08,tablet
+patch_0181,4,A,broken_end,2026-10-08,tablet
+patch_0182,4,A,broken_end,2026-10-08,tablet
+patch_0183,4,A,ok,2026-10-08,tablet
+patch_0184,4,A,slub,2026-10-08,tablet
+patch_0185,4,A,ok,2026-10-08,tablet
+patch_0186,4,A,hole,2026-10-08,tablet
+patch_0187,4,A,broken_end,2026-10-08,tablet
+patch_0188,4,A,ok,2026-10-08,tablet
+patch_0189,4,A,broken_end,2026-10-08,tablet
+patch_0190,4,A,ok,2026-10-08,tablet
+patch_0191,4,A,hole,2026-10-08,tablet
+patch_0192,4,A,broken_end,2026-10-08,tablet
+patch_0193,4,A,slub,2026-10-08,tablet
+patch_0194,4,A,broken_end,2026-10-08,tablet
+patch_0195,4,A,ok,2026-10-08,tablet
+patch_0196,4,A,ok,2026-10-08,tablet
+patch_0197,4,A,broken_end,2026-10-08,tablet
+patch_0198,4,A,ok,2026-10-08,tablet
+patch_0199,4,A,stain,2026-10-08,tablet
+patch_0200,4,A,broken_end,2026-10-08,tablet
+patch_0151,4,B,broken_end,2026-10-08,tablet
+patch_0152,4,B,stain,2026-10-08,tablet
+patch_0153,4,B,ok,2026-10-08,tablet
+patch_0154,4,B,hole,2026-10-08,tablet
+patch_0155,4,B,broken_end,2026-10-08,tablet
+patch_0156,4,B,ok,2026-10-08,tablet
+patch_0157,4,B,stain,2026-10-08,tablet
+patch_0158,4,B,ok,2026-10-08,tablet
+patch_0159,4,B,slub,2026-10-08,tablet
+patch_0160,4,B,ok,2026-10-08,tablet
+patch_0161,4,B,ok,2026-10-08,tablet
+patch_0162,4,B,ok,2026-10-08,tablet
+patch_0163,4,B,ok,2026-10-08,tablet
+patch_0164,4,B,slub,2026-10-08,tablet
+patch_0165,4,B,ok,2026-10-08,tablet
+patch_0166,4,B,ok,2026-10-08,tablet
+patch_0167,4,B,stain,2026-10-08,tablet
+patch_0168,4,B,ok,2026-10-08,tablet
+patch_0169,4,B,slub,2026-10-08,tablet
+patch_0170,4,B,hole,2026-10-08,tablet
+patch_0171,4,B,stain,2026-10-08,tablet
+patch_0172,4,B,ok,2026-10-08,tablet
+patch_0173,4,B,hole,2026-10-08,tablet
+patch_0174,4,B,stain,2026-10-08,tablet
+patch_0175,4,B,slub,2026-10-08,tablet
+patch_0176,4,B,stain,2026-10-08,tablet
+patch_0177,4,B,broken_end,2026-10-08,tablet
+patch_0178,4,B,stain,2026-10-08,tablet
+patch_0179,4,B,hole,2026-10-08,tablet
+patch_0180,4,B,hole,2026-10-08,tablet
+patch_0181,4,B,broken_end,2026-10-08,tablet
+patch_0182,4,B,broken_end,2026-10-08,tablet
+patch_0183,4,B,broken_end,2026-10-08,tablet
+patch_0184,4,B,slub,2026-10-08,tablet
+patch_0185,4,B,ok,2026-10-08,tablet
+patch_0186,4,B,hole,2026-10-08,tablet
+patch_0187,4,B,broken_end,2026-10-08,tablet
+patch_0188,4,B,hole,2026-10-08,tablet
+patch_0189,4,B,slub,2026-10-08,tablet
+patch_0190,4,B,ok,2026-10-08,tablet
+patch_0191,4,B,hole,2026-10-08,tablet
+patch_0192,4,B,broken_end,2026-10-08,tablet
+patch_0193,4,B,slub,2026-10-08,tablet
+patch_0194,4,B,broken_end,2026-10-08,tablet
+patch_0195,4,B,ok,2026-10-08,tablet
+patch_0196,4,B,ok,2026-10-08,tablet
+patch_0197,4,B,broken_end,2026-10-08,tablet
+patch_0198,4,B,ok,2026-10-08,tablet
+patch_0199,4,B,stain,2026-10-08,tablet
+patch_0200,4,B,broken_end,2026-10-08,tablet
+patch_0151,4,C,broken_end,2026-10-08,tablet
+patch_0152,4,C,stain,2026-10-08,tablet
+patch_0153,4,C,ok,2026-10-08,tablet
+patch_0154,4,C,hole,2026-10-08,tablet
+patch_0155,4,C,broken_end,2026-10-08,tablet
+patch_0156,4,C,ok,2026-10-08,tablet
+patch_0157,4,C,stain,2026-10-08,tablet
+patch_0158,4,C,ok,2026-10-08,tablet
+patch_0159,4,C,broken_end,2026-10-08,tablet
+patch_0160,4,C,ok,2026-10-08,tablet
+patch_0161,4,C,ok,2026-10-08,tablet
+patch_0162,4,C,ok,2026-10-08,tablet
+patch_0163,4,C,ok,2026-10-08,tablet
+patch_0164,4,C,slub,2026-10-08,tablet
+patch_0165,4,C,ok,2026-10-08,tablet
+patch_0166,4,C,ok,2026-10-08,tablet
+patch_0167,4,C,stain,2026-10-08,tablet
+patch_0168,4,C,ok,2026-10-08,tablet
+patch_0169,4,C,broken_end,2026-10-08,tablet
+patch_0170,4,C,hole,2026-10-08,tablet
+patch_0171,4,C,slub,2026-10-08,tablet
+patch_0172,4,C,ok,2026-10-08,tablet
+patch_0173,4,C,hole,2026-10-08,tablet
+patch_0174,4,C,ok,2026-10-08,tablet
+patch_0175,4,C,slub,2026-10-08,tablet
+patch_0176,4,C,stain,2026-10-08,tablet
+patch_0177,4,C,broken_end,2026-10-08,tablet
+patch_0178,4,C,stain,2026-10-08,tablet
+patch_0179,4,C,stain,2026-10-08,tablet
+patch_0180,4,C,ok,2026-10-08,tablet
+patch_0181,4,C,broken_end,2026-10-08,tablet
+patch_0182,4,C,broken_end,2026-10-08,tablet
+patch_0183,4,C,ok,2026-10-08,tablet
+patch_0184,4,C,slub,2026-10-08,tablet
+patch_0185,4,C,ok,2026-10-08,tablet
+patch_0186,4,C,hole,2026-10-08,tablet
+patch_0187,4,C,broken_end,2026-10-08,tablet
+patch_0188,4,C,ok,2026-10-08,tablet
+patch_0189,4,C,slub,2026-10-08,tablet
+patch_0190,4,C,ok,2026-10-08,tablet
+patch_0191,4,C,hole,2026-10-08,tablet
+patch_0192,4,C,broken_end,2026-10-08,tablet
+patch_0193,4,C,slub,2026-10-08,tablet
+patch_0194,4,C,broken_end,2026-10-08,tablet
+patch_0195,4,C,ok,2026-10-08,tablet
+patch_0196,4,C,ok,2026-10-08,tablet
+patch_0197,4,C,broken_end,2026-10-08,tablet
+patch_0198,4,C,ok,2026-10-08,tablet
+patch_0199,4,C,stain,2026-10-08,tablet
+patch_0200,4,C,broken_end,2026-10-08,tablet
+patch_0201,5,A,hole,2026-10-09,tablet
+patch_0202,5,A,ok,2026-10-09,tablet
+patch_0203,5,A,hole,2026-10-09,tablet
+patch_0204,5,A,hole,2026-10-09,tablet
+patch_0205,5,A,hole,2026-10-09,tablet
+patch_0206,5,A,stain,2026-10-09,tablet
+patch_0207,5,A,ok,2026-10-09,tablet
+patch_0208,5,A,hole,2026-10-09,tablet
+patch_0209,5,A,ok,2026-10-09,tablet
+patch_0210,5,A,ok,2026-10-09,tablet
+patch_0211,5,A,ok,2026-10-09,tablet
+patch_0212,5,A,ok,2026-10-09,tablet
+patch_0213,5,A,ok,2026-10-09,tablet
+patch_0214,5,A,ok,2026-10-09,tablet
+patch_0215,5,A,ok,2026-10-09,tablet
+patch_0216,5,A,slub,2026-10-09,tablet
+patch_0217,5,A,slub,2026-10-09,tablet
+patch_0218,5,A,ok,2026-10-09,tablet
+patch_0219,5,A,ok,2026-10-09,tablet
+patch_0220,5,A,stain,2026-10-09,tablet
+patch_0221,5,A,stain,2026-10-09,tablet
+patch_0222,5,A,broken_end,2026-10-09,tablet
+patch_0223,5,A,stain,2026-10-09,tablet
+patch_0224,5,A,ok,2026-10-09,tablet
+patch_0225,5,A,stain,2026-10-09,tablet
+patch_0226,5,A,ok,2026-10-09,tablet
+patch_0227,5,A,ok,2026-10-09,tablet
+patch_0228,5,A,broken_end,2026-10-09,tablet
+patch_0229,5,A,broken_end,2026-10-09,tablet
+patch_0230,5,A,slub,2026-10-09,tablet
+patch_0231,5,A,ok,2026-10-09,tablet
+patch_0232,5,A,hole,2026-10-09,tablet
+patch_0233,5,A,broken_end,2026-10-09,tablet
+patch_0234,5,A,ok,2026-10-09,tablet
+patch_0235,5,A,stain,2026-10-09,tablet
+patch_0236,5,A,broken_end,2026-10-09,tablet
+patch_0237,5,A,ok,2026-10-09,tablet
+patch_0238,5,A,ok,2026-10-09,tablet
+patch_0239,5,A,slub,2026-10-09,tablet
+patch_0240,5,A,stain,2026-10-09,tablet
+patch_0241,5,A,ok,2026-10-09,tablet
+patch_0242,5,A,stain,2026-10-09,tablet
+patch_0243,5,A,stain,2026-10-09,tablet
+patch_0244,5,A,stain,2026-10-09,tablet
+patch_0245,5,A,hole,2026-10-09,tablet
+patch_0246,5,A,broken_end,2026-10-09,tablet
+patch_0247,5,A,stain,2026-10-09,tablet
+patch_0248,5,A,ok,2026-10-09,tablet
+patch_0249,5,A,hole,2026-10-09,tablet
+patch_0250,5,A,hole,2026-10-09,tablet
+patch_0201,5,B,hole,2026-10-09,tablet
+patch_0202,5,B,ok,2026-10-09,tablet
+patch_0203,5,B,broken_end,2026-10-09,tablet
+patch_0204,5,B,hole,2026-10-09,tablet
+patch_0205,5,B,hole,2026-10-09,tablet
+patch_0206,5,B,stain,2026-10-09,tablet
+patch_0207,5,B,slub,2026-10-09,tablet
+patch_0208,5,B,hole,2026-10-09,tablet
+patch_0209,5,B,ok,2026-10-09,tablet
+patch_0210,5,B,ok,2026-10-09,tablet
+patch_0211,5,B,ok,2026-10-09,tablet
+patch_0212,5,B,ok,2026-10-09,tablet
+patch_0213,5,B,ok,2026-10-09,tablet
+patch_0214,5,B,ok,2026-10-09,tablet
+patch_0215,5,B,ok,2026-10-09,tablet
+patch_0216,5,B,ok,2026-10-09,tablet
+patch_0217,5,B,slub,2026-10-09,tablet
+patch_0218,5,B,ok,2026-10-09,tablet
+patch_0219,5,B,ok,2026-10-09,tablet
+patch_0220,5,B,stain,2026-10-09,tablet
+patch_0221,5,B,hole,2026-10-09,tablet
+patch_0222,5,B,hole,2026-10-09,tablet
+patch_0223,5,B,stain,2026-10-09,tablet
+patch_0224,5,B,ok,2026-10-09,tablet
+patch_0225,5,B,stain,2026-10-09,tablet
+patch_0226,5,B,ok,2026-10-09,tablet
+patch_0227,5,B,ok,2026-10-09,tablet
+patch_0228,5,B,broken_end,2026-10-09,tablet
+patch_0229,5,B,broken_end,2026-10-09,tablet
+patch_0230,5,B,hole,2026-10-09,tablet
+patch_0231,5,B,ok,2026-10-09,tablet
+patch_0232,5,B,hole,2026-10-09,tablet
+patch_0233,5,B,broken_end,2026-10-09,tablet
+patch_0234,5,B,ok,2026-10-09,tablet
+patch_0235,5,B,ok,2026-10-09,tablet
+patch_0236,5,B,broken_end,2026-10-09,tablet
+patch_0237,5,B,hole,2026-10-09,tablet
+patch_0238,5,B,ok,2026-10-09,tablet
+patch_0239,5,B,slub,2026-10-09,tablet
+patch_0240,5,B,stain,2026-10-09,tablet
+patch_0241,5,B,ok,2026-10-09,tablet
+patch_0242,5,B,stain,2026-10-09,tablet
+patch_0243,5,B,stain,2026-10-09,tablet
+patch_0244,5,B,stain,2026-10-09,tablet
+patch_0245,5,B,hole,2026-10-09,tablet
+patch_0246,5,B,ok,2026-10-09,tablet
+patch_0247,5,B,stain,2026-10-09,tablet
+patch_0248,5,B,ok,2026-10-09,tablet
+patch_0249,5,B,hole,2026-10-09,tablet
+patch_0250,5,B,hole,2026-10-09,tablet
+patch_0201,5,C,hole,2026-10-09,tablet
+patch_0202,5,C,ok,2026-10-09,tablet
+patch_0203,5,C,hole,2026-10-09,tablet
+patch_0204,5,C,hole,2026-10-09,tablet
+patch_0205,5,C,hole,2026-10-09,tablet
+patch_0206,5,C,ok,2026-10-09,tablet
+patch_0207,5,C,ok,2026-10-09,tablet
+patch_0208,5,C,hole,2026-10-09,tablet
+patch_0209,5,C,ok,2026-10-09,tablet
+patch_0210,5,C,ok,2026-10-09,tablet
+patch_0211,5,C,ok,2026-10-09,tablet
+patch_0212,5,C,ok,2026-10-09,tablet
+patch_0213,5,C,ok,2026-10-09,tablet
+patch_0214,5,C,ok,2026-10-09,tablet
+patch_0215,5,C,ok,2026-10-09,tablet
+patch_0216,5,C,slub,2026-10-09,tablet
+patch_0217,5,C,slub,2026-10-09,tablet
+patch_0218,5,C,ok,2026-10-09,tablet
+patch_0219,5,C,ok,2026-10-09,tablet
+patch_0220,5,C,stain,2026-10-09,tablet
+patch_0221,5,C,ok,2026-10-09,tablet
+patch_0222,5,C,broken_end,2026-10-09,tablet
+patch_0223,5,C,ok,2026-10-09,tablet
+patch_0224,5,C,ok,2026-10-09,tablet
+patch_0225,5,C,stain,2026-10-09,tablet
+patch_0226,5,C,ok,2026-10-09,tablet
+patch_0227,5,C,ok,2026-10-09,tablet
+patch_0228,5,C,broken_end,2026-10-09,tablet
+patch_0229,5,C,broken_end,2026-10-09,tablet
+patch_0230,5,C,slub,2026-10-09,tablet
+patch_0231,5,C,ok,2026-10-09,tablet
+patch_0232,5,C,hole,2026-10-09,tablet
+patch_0233,5,C,broken_end,2026-10-09,tablet
+patch_0234,5,C,ok,2026-10-09,tablet
+patch_0235,5,C,ok,2026-10-09,tablet
+patch_0236,5,C,broken_end,2026-10-09,tablet
+patch_0237,5,C,ok,2026-10-09,tablet
+patch_0238,5,C,ok,2026-10-09,tablet
+patch_0239,5,C,slub,2026-10-09,tablet
+patch_0240,5,C,ok,2026-10-09,tablet
+patch_0241,5,C,ok,2026-10-09,tablet
+patch_0242,5,C,ok,2026-10-09,tablet
+patch_0243,5,C,stain,2026-10-09,tablet
+patch_0244,5,C,ok,2026-10-09,tablet
+patch_0245,5,C,hole,2026-10-09,tablet
+patch_0246,5,C,broken_end,2026-10-09,tablet
+patch_0247,5,C,stain,2026-10-09,tablet
+patch_0248,5,C,ok,2026-10-09,tablet
+patch_0249,5,C,hole,2026-10-09,tablet
+patch_0250,5,C,hole,2026-10-09,tablet
+patch_0251,6,A,slub,2026-10-12,tablet
+patch_0252,6,A,ok,2026-10-12,tablet
+patch_0253,6,A,hole,2026-10-12,tablet
+patch_0254,6,A,slub,2026-10-12,tablet
+patch_0255,6,A,slub,2026-10-12,tablet
+patch_0256,6,A,slub,2026-10-12,tablet
+patch_0257,6,A,ok,2026-10-12,tablet
+patch_0258,6,A,ok,2026-10-12,tablet
+patch_0259,6,A,slub,2026-10-12,tablet
+patch_0260,6,A,stain,2026-10-12,tablet
+patch_0261,6,A,hole,2026-10-12,tablet
+patch_0262,6,A,ok,2026-10-12,tablet
+patch_0263,6,A,slub,2026-10-12,tablet
+patch_0264,6,A,ok,2026-10-12,tablet
+patch_0265,6,A,hole,2026-10-12,tablet
+patch_0266,6,A,broken_end,2026-10-12,tablet
+patch_0267,6,A,ok,2026-10-12,tablet
+patch_0268,6,A,stain,2026-10-12,tablet
+patch_0269,6,A,slub,2026-10-12,tablet
+patch_0270,6,A,ok,2026-10-12,tablet
+patch_0271,6,A,stain,2026-10-12,tablet
+patch_0272,6,A,ok,2026-10-12,tablet
+patch_0273,6,A,ok,2026-10-12,tablet
+patch_0274,6,A,ok,2026-10-12,tablet
+patch_0275,6,A,hole,2026-10-12,tablet
+patch_0276,6,A,ok,2026-10-12,tablet
+patch_0277,6,A,ok,2026-10-12,tablet
+patch_0278,6,A,ok,2026-10-12,tablet
+patch_0279,6,A,broken_end,2026-10-12,tablet
+patch_0280,6,A,broken_end,2026-10-12,tablet
+patch_0281,6,A,broken_end,2026-10-12,tablet
+patch_0282,6,A,stain,2026-10-12,tablet
+patch_0283,6,A,slub,2026-10-12,tablet
+patch_0284,6,A,broken_end,2026-10-12,tablet
+patch_0285,6,A,ok,2026-10-12,tablet
+patch_0286,6,A,hole,2026-10-12,tablet
+patch_0287,6,A,hole,2026-10-12,tablet
+patch_0288,6,A,stain,2026-10-12,tablet
+patch_0289,6,A,ok,2026-10-12,tablet
+patch_0290,6,A,slub,2026-10-12,tablet
+patch_0291,6,A,slub,2026-10-12,tablet
+patch_0292,6,A,stain,2026-10-12,tablet
+patch_0293,6,A,stain,2026-10-12,tablet
+patch_0294,6,A,stain,2026-10-12,tablet
+patch_0295,6,A,ok,2026-10-12,tablet
+patch_0296,6,A,broken_end,2026-10-12,tablet
+patch_0297,6,A,ok,2026-10-12,tablet
+patch_0298,6,A,hole,2026-10-12,tablet
+patch_0299,6,A,stain,2026-10-12,tablet
+patch_0300,6,A,hole,2026-10-12,tablet
+patch_0251,6,B,slub,2026-10-12,tablet
+patch_0252,6,B,ok,2026-10-12,tablet
+patch_0253,6,B,hole,2026-10-12,tablet
+patch_0254,6,B,slub,2026-10-12,tablet
+patch_0255,6,B,slub,2026-10-12,tablet
+patch_0256,6,B,stain,2026-10-12,tablet
+patch_0257,6,B,ok,2026-10-12,tablet
+patch_0258,6,B,ok,2026-10-12,tablet
+patch_0259,6,B,slub,2026-10-12,tablet
+patch_0260,6,B,stain,2026-10-12,tablet
+patch_0261,6,B,hole,2026-10-12,tablet
+patch_0262,6,B,ok,2026-10-12,tablet
+patch_0263,6,B,slub,2026-10-12,tablet
+patch_0264,6,B,ok,2026-10-12,tablet
+patch_0265,6,B,hole,2026-10-12,tablet
+patch_0266,6,B,broken_end,2026-10-12,tablet
+patch_0267,6,B,ok,2026-10-12,tablet
+patch_0268,6,B,stain,2026-10-12,tablet
+patch_0269,6,B,slub,2026-10-12,tablet
+patch_0270,6,B,ok,2026-10-12,tablet
+patch_0271,6,B,stain,2026-10-12,tablet
+patch_0272,6,B,ok,2026-10-12,tablet
+patch_0273,6,B,ok,2026-10-12,tablet
+patch_0274,6,B,ok,2026-10-12,tablet
+patch_0275,6,B,stain,2026-10-12,tablet
+patch_0276,6,B,slub,2026-10-12,tablet
+patch_0277,6,B,stain,2026-10-12,tablet
+patch_0278,6,B,ok,2026-10-12,tablet
+patch_0279,6,B,broken_end,2026-10-12,tablet
+patch_0280,6,B,broken_end,2026-10-12,tablet
+patch_0281,6,B,broken_end,2026-10-12,tablet
+patch_0282,6,B,ok,2026-10-12,tablet
+patch_0283,6,B,slub,2026-10-12,tablet
+patch_0284,6,B,broken_end,2026-10-12,tablet
+patch_0285,6,B,ok,2026-10-12,tablet
+patch_0286,6,B,hole,2026-10-12,tablet
+patch_0287,6,B,hole,2026-10-12,tablet
+patch_0288,6,B,stain,2026-10-12,tablet
+patch_0289,6,B,ok,2026-10-12,tablet
+patch_0290,6,B,hole,2026-10-12,tablet
+patch_0291,6,B,slub,2026-10-12,tablet
+patch_0292,6,B,stain,2026-10-12,tablet
+patch_0293,6,B,stain,2026-10-12,tablet
+patch_0294,6,B,slub,2026-10-12,tablet
+patch_0295,6,B,ok,2026-10-12,tablet
+patch_0296,6,B,broken_end,2026-10-12,tablet
+patch_0297,6,B,ok,2026-10-12,tablet
+patch_0298,6,B,hole,2026-10-12,tablet
+patch_0299,6,B,hole,2026-10-12,tablet
+patch_0300,6,B,hole,2026-10-12,tablet
+patch_0251,6,C,slub,2026-10-12,tablet
+patch_0252,6,C,ok,2026-10-12,tablet
+patch_0253,6,C,hole,2026-10-12,tablet
+patch_0254,6,C,slub,2026-10-12,tablet
+patch_0255,6,C,slub,2026-10-12,tablet
+patch_0256,6,C,slub,2026-10-12,tablet
+patch_0257,6,C,ok,2026-10-12,tablet
+patch_0258,6,C,ok,2026-10-12,tablet
+patch_0259,6,C,slub,2026-10-12,tablet
+patch_0260,6,C,stain,2026-10-12,tablet
+patch_0261,6,C,hole,2026-10-12,tablet
+patch_0262,6,C,ok,2026-10-12,tablet
+patch_0263,6,C,slub,2026-10-12,tablet
+patch_0264,6,C,ok,2026-10-12,tablet
+patch_0265,6,C,hole,2026-10-12,tablet
+patch_0266,6,C,slub,2026-10-12,tablet
+patch_0267,6,C,ok,2026-10-12,tablet
+patch_0268,6,C,stain,2026-10-12,tablet
+patch_0269,6,C,slub,2026-10-12,tablet
+patch_0270,6,C,ok,2026-10-12,tablet
+patch_0271,6,C,stain,2026-10-12,tablet
+patch_0272,6,C,ok,2026-10-12,tablet
+patch_0273,6,C,ok,2026-10-12,tablet
+patch_0274,6,C,ok,2026-10-12,tablet
+patch_0275,6,C,stain,2026-10-12,tablet
+patch_0276,6,C,ok,2026-10-12,tablet
+patch_0277,6,C,ok,2026-10-12,tablet
+patch_0278,6,C,ok,2026-10-12,tablet
+patch_0279,6,C,broken_end,2026-10-12,tablet
+patch_0280,6,C,broken_end,2026-10-12,tablet
+patch_0281,6,C,broken_end,2026-10-12,tablet
+patch_0282,6,C,ok,2026-10-12,tablet
+patch_0283,6,C,slub,2026-10-12,tablet
+patch_0284,6,C,broken_end,2026-10-12,tablet
+patch_0285,6,C,ok,2026-10-12,tablet
+patch_0286,6,C,hole,2026-10-12,tablet
+patch_0287,6,C,hole,2026-10-12,tablet
+patch_0288,6,C,ok,2026-10-12,tablet
+patch_0289,6,C,ok,2026-10-12,tablet
+patch_0290,6,C,slub,2026-10-12,tablet
+patch_0291,6,C,slub,2026-10-12,tablet
+patch_0292,6,C,stain,2026-10-12,tablet
+patch_0293,6,C,stain,2026-10-12,tablet
+patch_0294,6,C,stain,2026-10-12,tablet
+patch_0295,6,C,ok,2026-10-12,tablet
+patch_0296,6,C,broken_end,2026-10-12,tablet
+patch_0297,6,C,ok,2026-10-12,tablet
+patch_0298,6,C,hole,2026-10-12,tablet
+patch_0299,6,C,stain,2026-10-12,tablet
+patch_0300,6,C,hole,2026-10-12,tablet
+patch_0301,7,A,stain,2026-10-13,"paper sheet, typed later"
+patch_0302,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0303,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0304,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0305,7,A,stain,2026-10-13,"paper sheet, typed later"
+patch_0306,7,A,broken_end,2026-10-13,"paper sheet, typed later"
+patch_0307,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0308,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0309,7,A,stain,2026-10-13,"paper sheet, typed later"
+patch_0310,7,A,stain,2026-10-13,"paper sheet, typed later"
+patch_0311,7,A,broken_end,2026-10-13,"paper sheet, typed later"
+patch_0312,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0313,7,A,hole,2026-10-13,"paper sheet, typed later"
+patch_0314,7,A,broken_end,2026-10-13,"paper sheet, typed later"
+patch_0315,7,A,broken_end,2026-10-13,"paper sheet, typed later"
+patch_0316,7,A,stain,2026-10-13,"paper sheet, typed later"
+patch_0317,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0318,7,A,slub,2026-10-13,"paper sheet, typed later"
+patch_0319,7,A,hole,2026-10-13,"paper sheet, typed later"
+patch_0320,7,A,slub,2026-10-13,"paper sheet, typed later"
+patch_0321,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0322,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0323,7,A,hole,2026-10-13,"paper sheet, typed later"
+patch_0324,7,A,hole,2026-10-13,"paper sheet, typed later"
+patch_0325,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0326,7,A,stain,2026-10-13,"paper sheet, typed later"
+patch_0327,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0328,7,A,stain,2026-10-13,"paper sheet, typed later"
+patch_0329,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0330,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0331,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0332,7,A,broken_end,2026-10-13,"paper sheet, typed later"
+patch_0333,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0334,7,A,hole,2026-10-13,"paper sheet, typed later"
+patch_0335,7,A,stain,2026-10-13,"paper sheet, typed later"
+patch_0336,7,A,stain,2026-10-13,"paper sheet, typed later"
+patch_0337,7,A,slub,2026-10-13,"paper sheet, typed later"
+patch_0338,7,A,stain,2026-10-13,"paper sheet, typed later"
+patch_0339,7,A,broken_end,2026-10-13,"paper sheet, typed later"
+patch_0340,7,A,hole,2026-10-13,"paper sheet, typed later"
+patch_0341,7,A,broken_end,2026-10-13,"paper sheet, typed later"
+patch_0342,7,A,stain,2026-10-13,"paper sheet, typed later"
+patch_0343,7,A,stain,2026-10-13,"paper sheet, typed later"
+patch_0344,7,A,stain,2026-10-13,"paper sheet, typed later"
+patch_0345,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0346,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0347,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0348,7,A,broken_end,2026-10-13,"paper sheet, typed later"
+patch_0349,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0350,7,A,ok,2026-10-13,"paper sheet, typed later"
+patch_0301,7,C,slub,2026-10-13,tablet
+patch_0302,7,C,stain,2026-10-13,tablet
+patch_0303,7,C,stain,2026-10-13,tablet
+patch_0304,7,C,stain,2026-10-13,tablet
+patch_0305,7,C,ok,2026-10-13,tablet
+patch_0306,7,C,stain,2026-10-13,tablet
+patch_0307,7,C,broken_end,2026-10-13,tablet
+patch_0308,7,C,ok,2026-10-13,tablet
+patch_0309,7,C,ok,2026-10-13,tablet
+patch_0310,7,C,stain,2026-10-13,tablet
+patch_0311,7,C,stain,2026-10-13,tablet
+patch_0312,7,C,broken_end,2026-10-13,tablet
+patch_0313,7,C,ok,2026-10-13,tablet
+patch_0314,7,C,hole,2026-10-13,tablet
+patch_0315,7,C,broken_end,2026-10-13,tablet
+patch_0316,7,C,broken_end,2026-10-13,tablet
+patch_0317,7,C,stain,2026-10-13,tablet
+patch_0318,7,C,ok,2026-10-13,tablet
+patch_0319,7,C,slub,2026-10-13,tablet
+patch_0320,7,C,hole,2026-10-13,tablet
+patch_0321,7,C,slub,2026-10-13,tablet
+patch_0322,7,C,ok,2026-10-13,tablet
+patch_0323,7,C,ok,2026-10-13,tablet
+patch_0324,7,C,hole,2026-10-13,tablet
+patch_0325,7,C,hole,2026-10-13,tablet
+patch_0326,7,C,ok,2026-10-13,tablet
+patch_0327,7,C,stain,2026-10-13,tablet
+patch_0328,7,C,ok,2026-10-13,tablet
+patch_0329,7,C,stain,2026-10-13,tablet
+patch_0330,7,C,ok,2026-10-13,tablet
+patch_0331,7,C,ok,2026-10-13,tablet
+patch_0332,7,C,ok,2026-10-13,tablet
+patch_0333,7,C,broken_end,2026-10-13,tablet
+patch_0334,7,C,ok,2026-10-13,tablet
+patch_0335,7,C,hole,2026-10-13,tablet
+patch_0336,7,C,ok,2026-10-13,tablet
+patch_0337,7,C,stain,2026-10-13,tablet
+patch_0338,7,C,broken_end,2026-10-13,tablet
+patch_0339,7,C,stain,2026-10-13,tablet
+patch_0340,7,C,broken_end,2026-10-13,tablet
+patch_0341,7,C,hole,2026-10-13,tablet
+patch_0342,7,C,broken_end,2026-10-13,tablet
+patch_0343,7,C,stain,2026-10-13,tablet
+patch_0344,7,C,stain,2026-10-13,tablet
+patch_0345,7,C,stain,2026-10-13,tablet
+patch_0346,7,C,ok,2026-10-13,tablet
+patch_0347,7,C,ok,2026-10-13,tablet
+patch_0348,7,C,ok,2026-10-13,tablet
+patch_0349,7,C,broken_end,2026-10-13,tablet
+patch_0350,7,C,ok,2026-10-13,tablet
+patch_0351,8,A,broken_end,2026-10-14,"paper sheet, typed later"
+patch_0352,8,A,hole,2026-10-14,"paper sheet, typed later"
+patch_0353,8,A,slub,2026-10-14,"paper sheet, typed later"
+patch_0354,8,A,ok,2026-10-14,"paper sheet, typed later"
+patch_0355,8,A,slub,2026-10-14,"paper sheet, typed later"
+patch_0356,8,A,ok,2026-10-14,"paper sheet, typed later"
+patch_0357,8,A,stain,2026-10-14,"paper sheet, typed later"
+patch_0358,8,A,stain,2026-10-14,"paper sheet, typed later"
+patch_0359,8,A,stain,2026-10-14,"paper sheet, typed later"
+patch_0360,8,A,broken_end,2026-10-14,"paper sheet, typed later"
+patch_0361,8,A,slub,2026-10-14,"paper sheet, typed later"
+patch_0362,8,A,stain,2026-10-14,"paper sheet, typed later"
+patch_0363,8,A,broken_end,2026-10-14,"paper sheet, typed later"
+patch_0364,8,A,ok,2026-10-14,"paper sheet, typed later"
+patch_0365,8,A,ok,2026-10-14,"paper sheet, typed later"
+patch_0366,8,A,stain,2026-10-14,"paper sheet, typed later"
+patch_0367,8,A,broken_end,2026-10-14,"paper sheet, typed later"
+patch_0368,8,A,slub,2026-10-14,"paper sheet, typed later"
+patch_0369,8,A,ok,2026-10-14,"paper sheet, typed later"
+patch_0370,8,A,broken_end,2026-10-14,"paper sheet, typed later"
+patch_0371,8,A,hole,2026-10-14,"paper sheet, typed later"
+patch_0372,8,A,ok,2026-10-14,"paper sheet, typed later"
+patch_0373,8,A,broken_end,2026-10-14,"paper sheet, typed later"
+patch_0374,8,A,stain,2026-10-14,"paper sheet, typed later"
+patch_0375,8,A,hole,2026-10-14,"paper sheet, typed later"
+patch_0376,8,A,broken_end,2026-10-14,"paper sheet, typed later"
+patch_0377,8,A,hole,2026-10-14,"paper sheet, typed later"
+patch_0378,8,A,slub,2026-10-14,"paper sheet, typed later"
+patch_0379,8,A,stain,2026-10-14,"paper sheet, typed later"
+patch_0380,8,A,stain,2026-10-14,"paper sheet, typed later"
+patch_0381,8,A,ok,2026-10-14,"paper sheet, typed later"
+patch_0382,8,A,slub,2026-10-14,"paper sheet, typed later"
+patch_0383,8,A,stain,2026-10-14,"paper sheet, typed later"
+patch_0384,8,A,ok,2026-10-14,"paper sheet, typed later"
+patch_0385,8,A,ok,2026-10-14,"paper sheet, typed later"
+patch_0386,8,A,hole,2026-10-14,"paper sheet, typed later"
+patch_0387,8,A,stain,2026-10-14,"paper sheet, typed later"
+patch_0388,8,A,slub,2026-10-14,"paper sheet, typed later"
+patch_0389,8,A,hole,2026-10-14,"paper sheet, typed later"
+patch_0390,8,A,slub,2026-10-14,"paper sheet, typed later"
+patch_0391,8,A,hole,2026-10-14,"paper sheet, typed later"
+patch_0392,8,A,slub,2026-10-14,"paper sheet, typed later"
+patch_0393,8,A,ok,2026-10-14,"paper sheet, typed later"
+patch_0394,8,A,ok,2026-10-14,"paper sheet, typed later"
+patch_0395,8,A,stain,2026-10-14,"paper sheet, typed later"
+patch_0396,8,A,slub,2026-10-14,"paper sheet, typed later"
+patch_0397,8,A,ok,2026-10-14,"paper sheet, typed later"
+patch_0398,8,A,hole,2026-10-14,"paper sheet, typed later"
+patch_0399,8,A,ok,2026-10-14,"paper sheet, typed later"
+patch_0400,8,A,,2026-10-14,"paper sheet, typed later"
+patch_0351,8,C,ok,2026-10-14,tablet
+patch_0352,8,C,broken_end,2026-10-14,tablet
+patch_0353,8,C,hole,2026-10-14,tablet
+patch_0354,8,C,slub,2026-10-14,tablet
+patch_0355,8,C,ok,2026-10-14,tablet
+patch_0356,8,C,slub,2026-10-14,tablet
+patch_0357,8,C,ok,2026-10-14,tablet
+patch_0358,8,C,stain,2026-10-14,tablet
+patch_0359,8,C,ok,2026-10-14,tablet
+patch_0360,8,C,ok,2026-10-14,tablet
+patch_0361,8,C,broken_end,2026-10-14,tablet
+patch_0362,8,C,slub,2026-10-14,tablet
+patch_0363,8,C,ok,2026-10-14,tablet
+patch_0364,8,C,slub,2026-10-14,tablet
+patch_0365,8,C,ok,2026-10-14,tablet
+patch_0366,8,C,ok,2026-10-14,tablet
+patch_0367,8,C,stain,2026-10-14,tablet
+patch_0368,8,C,broken_end,2026-10-14,tablet
+patch_0369,8,C,slub,2026-10-14,tablet
+patch_0370,8,C,ok,2026-10-14,tablet
+patch_0371,8,C,broken_end,2026-10-14,tablet
+patch_0372,8,C,hole,2026-10-14,tablet
+patch_0373,8,C,ok,2026-10-14,tablet
+patch_0374,8,C,broken_end,2026-10-14,tablet
+patch_0375,8,C,stain,2026-10-14,tablet
+patch_0376,8,C,hole,2026-10-14,tablet
+patch_0377,8,C,broken_end,2026-10-14,tablet
+patch_0378,8,C,hole,2026-10-14,tablet
+patch_0379,8,C,slub,2026-10-14,tablet
+patch_0380,8,C,stain,2026-10-14,tablet
+patch_0381,8,C,ok,2026-10-14,tablet
+patch_0382,8,C,ok,2026-10-14,tablet
+patch_0383,8,C,slub,2026-10-14,tablet
+patch_0384,8,C,stain,2026-10-14,tablet
+patch_0385,8,C,ok,2026-10-14,tablet
+patch_0386,8,C,ok,2026-10-14,tablet
+patch_0387,8,C,hole,2026-10-14,tablet
+patch_0388,8,C,stain,2026-10-14,tablet
+patch_0389,8,C,slub,2026-10-14,tablet
+patch_0390,8,C,hole,2026-10-14,tablet
+patch_0391,8,C,slub,2026-10-14,tablet
+patch_0392,8,C,hole,2026-10-14,tablet
+patch_0393,8,C,slub,2026-10-14,tablet
+patch_0394,8,C,ok,2026-10-14,tablet
+patch_0395,8,C,ok,2026-10-14,tablet
+patch_0396,8,C,stain,2026-10-14,tablet
+patch_0397,8,C,slub,2026-10-14,tablet
+patch_0398,8,C,ok,2026-10-14,tablet
+patch_0399,8,C,stain,2026-10-14,tablet
+patch_0400,8,C,ok,2026-10-14,tablet
+patch_0401,9,A,hole,2026-10-15,tablet
+patch_0402,9,A,ok,2026-10-15,tablet
+patch_0403,9,A,slub,2026-10-15,tablet
+patch_0404,9,A,slub,2026-10-15,tablet
+patch_0405,9,A,ok,2026-10-15,tablet
+patch_0406,9,A,ok,2026-10-15,tablet
+patch_0407,9,A,slub,2026-10-15,tablet
+patch_0408,9,A,ok,2026-10-15,tablet
+patch_0409,9,A,stain,2026-10-15,tablet
+patch_0410,9,A,slub,2026-10-15,tablet
+patch_0411,9,A,stain,2026-10-15,tablet
+patch_0412,9,A,ok,2026-10-15,tablet
+patch_0413,9,A,ok,2026-10-15,tablet
+patch_0414,9,A,stain,2026-10-15,tablet
+patch_0415,9,A,stain,2026-10-15,tablet
+patch_0416,9,A,ok,2026-10-15,tablet
+patch_0417,9,A,ok,2026-10-15,tablet
+patch_0418,9,A,hole,2026-10-15,tablet
+patch_0419,9,A,ok,2026-10-15,tablet
+patch_0420,9,A,slub,2026-10-15,tablet
+patch_0421,9,A,ok,2026-10-15,tablet
+patch_0422,9,A,hole,2026-10-15,tablet
+patch_0423,9,A,broken_end,2026-10-15,tablet
+patch_0424,9,A,hole,2026-10-15,tablet
+patch_0425,9,A,stain,2026-10-15,tablet
+patch_0426,9,A,broken_end,2026-10-15,tablet
+patch_0427,9,A,stain,2026-10-15,tablet
+patch_0428,9,A,slub,2026-10-15,tablet
+patch_0429,9,A,ok,2026-10-15,tablet
+patch_0430,9,A,hole,2026-10-15,tablet
+patch_0431,9,A,stain,2026-10-15,tablet
+patch_0432,9,A,ok,2026-10-15,tablet
+patch_0433,9,A,ok,2026-10-15,tablet
+patch_0434,9,A,ok,2026-10-15,tablet
+patch_0435,9,A,ok,2026-10-15,tablet
+patch_0436,9,A,broken_end,2026-10-15,tablet
+patch_0437,9,A,stain,2026-10-15,tablet
+patch_0438,9,A,hole,2026-10-15,tablet
+patch_0439,9,A,broken_end,2026-10-15,tablet
+patch_0440,9,A,slub,2026-10-15,tablet
+patch_0441,9,A,hole,2026-10-15,tablet
+patch_0442,9,A,ok,2026-10-15,tablet
+patch_0443,9,A,broken_end,2026-10-15,tablet
+patch_0444,9,A,ok,2026-10-15,tablet
+patch_0445,9,A,slub,2026-10-15,tablet
+patch_0446,9,A,stain,2026-10-15,tablet
+patch_0447,9,A,broken_end,2026-10-15,tablet
+patch_0448,9,A,slub,2026-10-15,tablet
+patch_0449,9,A,ok,2026-10-15,tablet
+patch_0450,9,A,ok,2026-10-15,tablet
+patch_0401,9,C,hole,2026-10-15,tablet
+patch_0402,9,C,ok,2026-10-15,tablet
+patch_0403,9,C,slub,2026-10-15,tablet
+patch_0404,9,C,broken_end,2026-10-15,tablet
+patch_0405,9,C,ok,2026-10-15,tablet
+patch_0406,9,C,ok,2026-10-15,tablet
+patch_0407,9,C,slub,2026-10-15,tablet
+patch_0408,9,C,ok,2026-10-15,tablet
+patch_0409,9,C,stain,2026-10-15,tablet
+patch_0410,9,C,slub,2026-10-15,tablet
+patch_0411,9,C,hole,2026-10-15,tablet
+patch_0412,9,C,stain,2026-10-15,tablet
+patch_0413,9,C,ok,2026-10-15,tablet
+patch_0414,9,C,stain,2026-10-15,tablet
+patch_0415,9,C,stain,2026-10-15,tablet
+patch_0416,9,C,ok,2026-10-15,tablet
+patch_0417,9,C,ok,2026-10-15,tablet
+patch_0418,9,C,hole,2026-10-15,tablet
+patch_0419,9,C,ok,2026-10-15,tablet
+patch_0420,9,C,slub,2026-10-15,tablet
+patch_0421,9,C,ok,2026-10-15,tablet
+patch_0422,9,C,hole,2026-10-15,tablet
+patch_0423,9,C,broken_end,2026-10-15,tablet
+patch_0424,9,C,hole,2026-10-15,tablet
+patch_0425,9,C,stain,2026-10-15,tablet
+patch_0426,9,C,broken_end,2026-10-15,tablet
+patch_0427,9,C,stain,2026-10-15,tablet
+patch_0428,9,C,slub,2026-10-15,tablet
+patch_0429,9,C,ok,2026-10-15,tablet
+patch_0430,9,C,hole,2026-10-15,tablet
+patch_0431,9,C,hole,2026-10-15,tablet
+patch_0432,9,C,stain,2026-10-15,tablet
+patch_0433,9,C,ok,2026-10-15,tablet
+patch_0434,9,C,ok,2026-10-15,tablet
+patch_0435,9,C,ok,2026-10-15,tablet
+patch_0436,9,C,broken_end,2026-10-15,tablet
+patch_0437,9,C,stain,2026-10-15,tablet
+patch_0438,9,C,hole,2026-10-15,tablet
+patch_0439,9,C,broken_end,2026-10-15,tablet
+patch_0440,9,C,slub,2026-10-15,tablet
+patch_0441,9,C,hole,2026-10-15,tablet
+patch_0442,9,C,ok,2026-10-15,tablet
+patch_0443,9,C,broken_end,2026-10-15,tablet
+patch_0444,9,C,ok,2026-10-15,tablet
+patch_0445,9,C,slub,2026-10-15,tablet
+patch_0446,9,C,stain,2026-10-15,tablet
+patch_0447,9,C,broken_end,2026-10-15,tablet
+patch_0448,9,C,slub,2026-10-15,tablet
+patch_0449,9,C,ok,2026-10-15,tablet
+patch_0450,9,C,ok,2026-10-15,tablet
